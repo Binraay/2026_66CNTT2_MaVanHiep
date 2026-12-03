@@ -8,7 +8,6 @@ import java.util.Locale;
 
 public class Main {
     public static void main(String[] args) {
-        // In tiếng Việt có dấu bằng UTF-8, không phụ thuộc bảng mã mặc định của console
         System.setOut(new PrintStream(new FileOutputStream(FileDescriptor.out), true, StandardCharsets.UTF_8));
 
         GheVanPhong vp01 = new GheVanPhong("VP01", "Ghế xoay lưới Ergo", "Lưới, nhựa", 1_200_000, 15, "Chân sao 5 cánh", true);
@@ -26,7 +25,7 @@ public class Main {
         System.out.println("===== DANH SÁCH GHẾ =====");
         double tongGiaTriTon = 0;
         for (Ghe ghe : danhSach) {
-            ghe.hienThiThongTin();   // mỗi lớp con tự in theo cách của nó
+            ghe.hienThiThongTin(); 
             System.out.println();
             tongGiaTriTon += ghe.tinhGiaBan() * ghe.getSoLuongTon();
         }
