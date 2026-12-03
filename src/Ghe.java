@@ -11,7 +11,6 @@ public abstract class Ghe {
     }
 
     public Ghe(String maGhe, String tenGhe, String chatLieu, double donGiaGoc, int soLuongTon) {
-        // Gọi setter để dữ liệu luôn được kiểm tra hợp lệ
         setMaGhe(maGhe);
         setTenGhe(tenGhe);
         setChatLieu(chatLieu);
