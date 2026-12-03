@@ -15,7 +15,6 @@ public class Main {
         GheSofa sf01 = new GheSofa("SF01", "Sofa băng 3 chỗ", "Da PU", 4_500_000, 5, 3, 2.1);
         GheSofa sf02 = new GheSofa("SF02", "Sofa đơn thư giãn", "Vải nỉ", 2_800_000, 8, 1, 0.9);
 
-        // Một danh sách kiểu Ghe chứa cả hai loại lớp con (đa hình)
         List<Ghe> danhSach = new ArrayList<>();
         danhSach.add(vp01);
         danhSach.add(vp02);
