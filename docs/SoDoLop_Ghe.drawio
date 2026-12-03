@@ -1,0 +1,77 @@
+<mxfile host="app.diagrams.net" agent="Draw.io">
+  <diagram id="ClassDiagram_QuanLyGhe" name="SoDoLop_Ghe">
+    <mxGraphModel dx="723" dy="453" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1000" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" parent="1" style="text;html=1;align=left;verticalAlign=middle;fontSize=16;fontStyle=1;" value="SƠ ĐỒ LỚP – QUẢN LÝ GHẾ" vertex="1">
+          <mxGeometry height="30" width="400" x="40" y="15" as="geometry" />
+        </mxCell>
+        <mxCell id="class_Ghe" parent="1" style="swimlane;html=1;fontStyle=0;align=center;childLayout=stackLayout;horizontal=1;startSize=44;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#dae8fc;strokeColor=#6c8ebf;swimlaneFillColor=#ffffff;" value="&lt;br&gt;&lt;b&gt;&lt;i&gt;Ghe&lt;/i&gt;&lt;/b&gt;" vertex="1">
+          <mxGeometry height="372" width="300" x="310" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_Ghe" parent="class_Ghe" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;spacingTop=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="- maGhe: String&lt;br&gt;- tenGhe: String&lt;br&gt;- chatLieu: String&lt;br&gt;- donGiaGoc: double&lt;br&gt;- soLuongTon: int" vertex="1">
+          <mxGeometry height="88" width="300" y="44" as="geometry" />
+        </mxCell>
+        <mxCell id="line_Ghe" parent="class_Ghe" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#6c8ebf;" value="" vertex="1">
+          <mxGeometry height="8" width="300" y="132" as="geometry" />
+        </mxCell>
+        <mxCell id="method_Ghe" parent="class_Ghe" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;spacingTop=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ Ghe()&lt;br&gt;+ Ghe(String, String, String, double, int)&lt;br&gt;+ getMaGhe(): String&lt;br&gt;+ setMaGhe(String): void&lt;br&gt;+ getTenGhe(): String&lt;br&gt;+ setTenGhe(String): void&lt;br&gt;+ getChatLieu(): String&lt;br&gt;+ setChatLieu(String): void&lt;br&gt;+ getDonGiaGoc(): double&lt;br&gt;+ setDonGiaGoc(double): void&lt;br&gt;+ getSoLuongTon(): int&lt;br&gt;+ setSoLuongTon(int): void&lt;br&gt;&lt;i&gt;+ tinhGiaBan(): double&lt;/i&gt;&lt;br&gt;+ hienThiThongTin(): void" vertex="1">
+          <mxGeometry height="232" width="300" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="class_GheVanPhong" parent="1" style="swimlane;html=1;fontStyle=1;align=center;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;" value="GheVanPhong" vertex="1">
+          <mxGeometry height="212" width="400" x="40" y="502" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_GheVanPhong" parent="class_GheVanPhong" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;spacingTop=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="- loaiChanGhe: String&lt;br&gt;- coTayVin: boolean" vertex="1">
+          <mxGeometry height="40" width="400" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="line_GheVanPhong" parent="class_GheVanPhong" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="8" width="400" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="method_GheVanPhong" parent="class_GheVanPhong" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;spacingTop=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ GheVanPhong()&lt;br&gt;+ GheVanPhong(String, String, String, double, int, String, boolean)&lt;br&gt;+ getLoaiChanGhe(): String&lt;br&gt;+ setLoaiChanGhe(String): void&lt;br&gt;+ isCoTayVin(): boolean&lt;br&gt;+ setCoTayVin(boolean): void&lt;br&gt;+ tinhGiaBan(): double&lt;br&gt;+ hienThiThongTin(): void" vertex="1">
+          <mxGeometry height="136" width="400" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="class_GheSofa" parent="1" style="swimlane;html=1;fontStyle=1;align=center;childLayout=stackLayout;horizontal=1;startSize=28;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;fillColor=#d5e8d4;strokeColor=#82b366;swimlaneFillColor=#ffffff;" value="GheSofa" vertex="1">
+          <mxGeometry height="212" width="400" x="480" y="502" as="geometry" />
+        </mxCell>
+        <mxCell id="attr_GheSofa" parent="class_GheSofa" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;spacingTop=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="- soChoNgoi: int&lt;br&gt;- chieuDai: double" vertex="1">
+          <mxGeometry height="40" width="400" y="28" as="geometry" />
+        </mxCell>
+        <mxCell id="line_GheSofa" parent="class_GheSofa" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="8" width="400" y="68" as="geometry" />
+        </mxCell>
+        <mxCell id="method_GheSofa" parent="class_GheSofa" style="text;html=1;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=8;spacingRight=4;spacingTop=2;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="+ GheSofa()&lt;br&gt;+ GheSofa(String, String, String, double, int, int, double)&lt;br&gt;+ getSoChoNgoi(): int&lt;br&gt;+ setSoChoNgoi(int): void&lt;br&gt;+ getChieuDai(): double&lt;br&gt;+ setChieuDai(double): void&lt;br&gt;+ tinhGiaBan(): double&lt;br&gt;+ hienThiThongTin(): void" vertex="1">
+          <mxGeometry height="136" width="400" y="76" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_VP_Ghe" edge="1" parent="1" source="class_GheVanPhong" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=14;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="class_Ghe" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="240" y="467" />
+              <mxPoint x="460" y="467" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="edge_Sofa_Ghe" edge="1" parent="1" source="class_GheSofa" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=0;endSize=14;strokeWidth=1.5;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="class_Ghe" value="">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="680" y="467" />
+              <mxPoint x="460" y="467" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note_VP" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;size=14;" value="&lt;b&gt;tinhGiaBan()&lt;/b&gt;&lt;br&gt;giaBan = donGiaGoc × (1 + 10% nếu coTayVin = true)" vertex="1">
+          <mxGeometry height="48" width="400" x="40" y="744" as="geometry" />
+        </mxCell>
+        <mxCell id="note_Sofa" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=12;align=left;verticalAlign=middle;spacingLeft=8;size=14;" value="&lt;b&gt;tinhGiaBan()&lt;/b&gt;&lt;br&gt;giaBan = donGiaGoc × (1 + 15% × (soChoNgoi - 1))" vertex="1">
+          <mxGeometry height="48" width="400" x="480" y="744" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_note_VP" edge="1" parent="1" source="note_VP" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="class_GheVanPhong" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="edge_note_Sofa" edge="1" parent="1" source="note_Sofa" style="endArrow=none;dashed=1;html=1;strokeColor=#666666;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="class_GheSofa" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
